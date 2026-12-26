@@ -1,0 +1,31 @@
+*{box-sizing:border-box}body{margin:0;background:#0C0E11;color:#E9EEF2;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+button{font:inherit;cursor:pointer}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes flash{0%{background:rgba(124,231,192,.22)}100%{background:transparent}}
+.block{animation:rise .16s ease-out;background:#141A20;border:1px solid #1F272F;border-radius:14px;padding:16px 18px 16px 22px;position:relative;overflow:hidden}
+.block.flash{animation:rise .16s ease-out,flash .12s ease-out}
+.edge{position:absolute;left:0;top:0;bottom:0;width:3px;background:#7CE7C0}
+.edge.amber{background:#F2B544}
+.turnlabel{font-family:ui-monospace,monospace;font-size:10px;color:#93A0AC;margin-bottom:8px;letter-spacing:.06em}
+h2{font-size:15px;margin:0 0 10px}.sec{color:#93A0AC;font-size:11px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px}
+input,select{background:#0C0E11;border:1px solid #1F272F;color:#E9EEF2;border-radius:8px;padding:8px 10px;font:inherit}
+input:focus{outline:1px solid #7CE7C0}
+.btn{background:#7CE7C0;color:#06231A;border:0;border-radius:8px;padding:8px 14px;font-weight:650}
+.ghost{background:transparent;border:1px solid #1F272F;color:#E9EEF2;border-radius:8px;padding:7px 12px}
+.ghost:hover{border-color:#7CE7C0;color:#7CE7C0}
+.chip{border:1px solid #1F272F;background:#141A20;color:#93A0AC;border-radius:999px;padding:6px 12px;font-size:13px}
+.chip:hover{color:#7CE7C0;border-color:#7CE7C0}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:8px 10px;border-bottom:1px solid #1F272F;text-align:left;vertical-align:top}
+th{color:#93A0AC;font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.05em}
+tr.rec td{background:rgba(242,181,68,.07)}
+.rec{color:#F2B544;font-weight:650}
+.bar{height:8px;background:#1F272F;border-radius:99px;overflow:hidden}.bar>i{display:block;height:100%;background:#7CE7C0}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.cal button{border:1px solid #1F272F;background:#0C0E11;color:#E9EEF2;border-radius:8px;padding:8px 2px;font-size:12px}
+.cal button.marked{border-color:#7CE7C0;color:#7CE7C0;background:rgba(124,231,192,.08)}
+.cal button:disabled{opacity:.25}
+.drawer{background:#0C0E11;border-left:1px solid #1F272F}
+pre{font-family:ui-monospace,monospace;font-size:11px;line-height:1.55;color:#93A0AC;overflow:auto}
+input[type=range]{accent-color:#7CE7C0;width:100%}
+label.tog{display:flex;gap:8px;align-items:center;font-size:13px;color:#93A0AC}

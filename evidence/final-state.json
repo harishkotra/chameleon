@@ -1,0 +1,507 @@
+{
+  "state": {
+    "destination": "Hampi",
+    "travellers": 2,
+    "currency": "INR",
+    "budgetCap": 18000,
+    "acknowledgedCap": 18000,
+    "budgetRows": [
+      {
+        "label": "Stays",
+        "amount": 6480
+      },
+      {
+        "label": "Food",
+        "amount": 4320
+      },
+      {
+        "label": "Transport",
+        "amount": 3600
+      },
+      {
+        "label": "Activities & buffer",
+        "amount": 3600
+      }
+    ],
+    "startDate": "2027-02-10",
+    "endDate": "2027-02-14",
+    "daysCount": 5,
+    "itinerary": [
+      {
+        "label": "Day 1",
+        "date": "2027-02-10",
+        "items": [
+          {
+            "time": "07:00",
+            "title": "Sunrise at Matanga Hill",
+            "note": "Climb before 7:30 for clear light"
+          },
+          {
+            "time": "10:00",
+            "title": "Virupaksha Temple & Hampi Bazaar"
+          },
+          {
+            "time": "16:30",
+            "title": "Vittala Temple & stone chariot"
+          },
+          {
+            "time": "19:00",
+            "title": "Dinner by the Tungabhadra"
+          }
+        ]
+      },
+      {
+        "label": "Day 2",
+        "date": "2027-02-11",
+        "items": [
+          {
+            "time": "06:30",
+            "title": "Hemakuta Hill at dawn"
+          },
+          {
+            "time": "09:30",
+            "title": "Anegundi — banana plantations & river crossing"
+          },
+          {
+            "time": "13:00",
+            "title": "Lunch in Anegundi village"
+          },
+          {
+            "time": "17:00",
+            "title": "Sunset at Sanapur lake"
+          }
+        ]
+      },
+      {
+        "label": "Day 3",
+        "date": "2027-02-12",
+        "items": [
+          {
+            "time": "08:00",
+            "title": "Queen's Bath, Zanana Enclosure & Lotus Mahal"
+          },
+          {
+            "time": "11:00",
+            "title": "Elephant Stables & watch tower"
+          },
+          {
+            "time": "15:00",
+            "title": "Coracle ride on the Tungabhadra"
+          },
+          {
+            "time": "18:30",
+            "title": "Packing & early dinner"
+          }
+        ]
+      },
+      {
+        "label": "Day 4",
+        "date": "2027-02-13",
+        "items": [
+          {
+            "time": "07:30",
+            "title": "Kodandarama Temple quiet hour"
+          },
+          {
+            "time": "10:30",
+            "title": "Shopping — lambani craft & banana fibre"
+          },
+          {
+            "time": "12:30",
+            "title": "Final lunch, checkout by 13:00"
+          }
+        ]
+      },
+      {
+        "label": "Day 5",
+        "date": "2027-02-14",
+        "items": [
+          {
+            "time": "08:00",
+            "title": "Optional extra: Kishkinda — monkey sanctuary trail"
+          },
+          {
+            "time": "12:00",
+            "title": "Slow morning, late checkout"
+          },
+          {
+            "time": "15:00",
+            "title": "Head home"
+          }
+        ]
+      }
+    ],
+    "stays": [
+      {
+        "name": "Budget backpacker dorms, Hampi",
+        "pricePerNight": 1400,
+        "rating": 4,
+        "area": "Old town",
+        "recommended": false
+      },
+      {
+        "name": "Heritage haveli stay, Hampi",
+        "pricePerNight": 3600,
+        "rating": 4.6,
+        "area": "Old town",
+        "recommended": true,
+        "reason": "Best rating (4.6) within your limit at ₹3,600/night"
+      },
+      {
+        "name": "Riverside guesthouse, Hampi",
+        "pricePerNight": 2800,
+        "rating": 4.3,
+        "area": "Near the river",
+        "recommended": false
+      }
+    ],
+    "shortlist": [],
+    "booked": [
+      {
+        "text": "Book recommended stay: Heritage haveli stay, Hampi",
+        "done": false
+      },
+      {
+        "text": "Reserve transport to Hampi",
+        "done": false
+      },
+      {
+        "text": "Tickets / entry passes for main sights",
+        "done": false
+      },
+      {
+        "text": "Confirm dates with 2 traveller(s) (2027-02-10)",
+        "done": false
+      },
+      {
+        "text": "Keep spend inside ₹18,000 cap",
+        "done": true
+      }
+    ],
+    "notes": [
+      "Trip to Hampi: 4 days, 2 traveller(s), cap ₹25,000. Here's the shape from what I know so far.",
+      "Against your ₹25,000 cap and ₹4,000/night limit: Heritage haveli stay, Hampi wins — Best rating (4.6) within your limit at ₹3,600/night.",
+      "Cap changed by you to ₹18,000 (was ₹25,000). I read that from shared state — adjusting recommendations against ₹18,000.",
+      "Recommended: Heritage haveli stay, Hampi — Best rating (4.6) within your limit at ₹3,600/night.",
+      "Added a day — now 5 days, ending 2027-02-14."
+    ]
+  },
+  "blocks": [
+    {
+      "slot": "note",
+      "component": "Note",
+      "props": {
+        "text": "Added a day — now 5 days, ending 2027-02-14.",
+        "tone": "info"
+      },
+      "turn": 1
+    },
+    {
+      "slot": "calendar",
+      "component": "Calendar",
+      "props": {
+        "month": "2027-02",
+        "marked": [
+          {
+            "date": "2027-02-10",
+            "label": "Day 1"
+          },
+          {
+            "date": "2027-02-11",
+            "label": "Day 2"
+          },
+          {
+            "date": "2027-02-12",
+            "label": "Day 3"
+          },
+          {
+            "date": "2027-02-13",
+            "label": "Day 4"
+          },
+          {
+            "date": "2027-02-14",
+            "label": "Day 5"
+          }
+        ]
+      },
+      "turn": 1
+    },
+    {
+      "slot": "timeline",
+      "component": "Timeline",
+      "props": {
+        "days": [
+          {
+            "label": "Day 1",
+            "date": "2027-02-10",
+            "items": [
+              {
+                "time": "07:00",
+                "title": "Sunrise at Matanga Hill",
+                "note": "Climb before 7:30 for clear light"
+              },
+              {
+                "time": "10:00",
+                "title": "Virupaksha Temple & Hampi Bazaar"
+              },
+              {
+                "time": "16:30",
+                "title": "Vittala Temple & stone chariot"
+              },
+              {
+                "time": "19:00",
+                "title": "Dinner by the Tungabhadra"
+              }
+            ]
+          },
+          {
+            "label": "Day 2",
+            "date": "2027-02-11",
+            "items": [
+              {
+                "time": "06:30",
+                "title": "Hemakuta Hill at dawn"
+              },
+              {
+                "time": "09:30",
+                "title": "Anegundi — banana plantations & river crossing"
+              },
+              {
+                "time": "13:00",
+                "title": "Lunch in Anegundi village"
+              },
+              {
+                "time": "17:00",
+                "title": "Sunset at Sanapur lake"
+              }
+            ]
+          },
+          {
+            "label": "Day 3",
+            "date": "2027-02-12",
+            "items": [
+              {
+                "time": "08:00",
+                "title": "Queen's Bath, Zanana Enclosure & Lotus Mahal"
+              },
+              {
+                "time": "11:00",
+                "title": "Elephant Stables & watch tower"
+              },
+              {
+                "time": "15:00",
+                "title": "Coracle ride on the Tungabhadra"
+              },
+              {
+                "time": "18:30",
+                "title": "Packing & early dinner"
+              }
+            ]
+          },
+          {
+            "label": "Day 4",
+            "date": "2027-02-13",
+            "items": [
+              {
+                "time": "07:30",
+                "title": "Kodandarama Temple quiet hour"
+              },
+              {
+                "time": "10:30",
+                "title": "Shopping — lambani craft & banana fibre"
+              },
+              {
+                "time": "12:30",
+                "title": "Final lunch, checkout by 13:00"
+              }
+            ]
+          },
+          {
+            "label": "Day 5",
+            "date": "2027-02-14",
+            "items": [
+              {
+                "time": "08:00",
+                "title": "Optional extra: Kishkinda — monkey sanctuary trail"
+              },
+              {
+                "time": "12:00",
+                "title": "Slow morning, late checkout"
+              },
+              {
+                "time": "15:00",
+                "title": "Head home"
+              }
+            ]
+          }
+        ]
+      },
+      "turn": 1
+    },
+    {
+      "slot": "budget",
+      "component": "BudgetBars",
+      "props": {
+        "currency": "INR",
+        "rows": [
+          {
+            "label": "Stays",
+            "amount": 6480
+          },
+          {
+            "label": "Food",
+            "amount": 4320
+          },
+          {
+            "label": "Transport",
+            "amount": 3600
+          },
+          {
+            "label": "Activities & buffer",
+            "amount": 3600
+          }
+        ],
+        "cap": 18000
+      },
+      "turn": 1
+    },
+    {
+      "slot": "stays",
+      "component": "Table",
+      "props": {
+        "columns": [
+          "Stay",
+          "Per night",
+          "Rating",
+          "Area",
+          "Verdict"
+        ],
+        "rows": [
+          [
+            "Budget backpacker dorms, Hampi",
+            "₹1,400",
+            "4",
+            "Old town",
+            "—"
+          ],
+          [
+            "Heritage haveli stay, Hampi",
+            "₹3,600",
+            "4.6",
+            "Old town",
+            "★ Recommended — Best rating (4.6) within your limit at ₹3,600/night"
+          ],
+          [
+            "Riverside guesthouse, Hampi",
+            "₹2,800",
+            "4.3",
+            "Near the river",
+            "—"
+          ]
+        ]
+      },
+      "turn": 2
+    },
+    {
+      "slot": "checklist",
+      "component": "Checklist",
+      "props": {
+        "title": "Still to book",
+        "items": [
+          {
+            "text": "Book recommended stay: Heritage haveli stay, Hampi",
+            "done": false
+          },
+          {
+            "text": "Reserve transport to Hampi",
+            "done": false
+          },
+          {
+            "text": "Tickets / entry passes for main sights",
+            "done": false
+          },
+          {
+            "text": "Confirm dates with 2 traveller(s) (2027-02-10)",
+            "done": false
+          },
+          {
+            "text": "Keep spend inside ₹18,000 cap",
+            "done": true
+          }
+        ]
+      },
+      "turn": 4
+    }
+  ],
+  "sequence": [
+    {
+      "turn": 1,
+      "prompt": "Planning 4 days in Hampi in February, two of us, budget 25000",
+      "blocks": [
+        "Note@note(turn 1)",
+        "Calendar@calendar(turn 1)",
+        "Timeline@timeline(turn 1)",
+        "BudgetBars@budget(turn 1)"
+      ],
+      "reply": "Planned Hampi — 4 days. Calendar, timeline and budget rendered from shared state."
+    },
+    {
+      "turn": 2,
+      "prompt": "Compare three stays under 4000 a night",
+      "blocks": [
+        "Note@note(turn 1)",
+        "Calendar@calendar(turn 1)",
+        "Timeline@timeline(turn 1)",
+        "BudgetBars@budget(turn 1)",
+        "Table@stays(turn 2)"
+      ],
+      "reply": "Compared 3 stays. Recommended Heritage haveli stay, Hampi (₹3,600/night, Best rating (4.6) within your limit at ₹3,600/night)."
+    },
+    {
+      "turn": 3,
+      "prompt": "Compare three stays under 4000 a night (after human cap edit)",
+      "blocks": [
+        "Note@note",
+        "Calendar@calendar",
+        "Timeline@timeline",
+        "BudgetBars@budget",
+        "Table@stays"
+      ],
+      "reply": "Compared 3 stays. Recommended Heritage haveli stay, Hampi (₹3,600/night, Best rating (4.6) within your limit at ₹3,600/night)."
+    },
+    {
+      "turn": 4,
+      "prompt": "What do I still need to book?",
+      "blocks": [
+        "Note@note",
+        "Calendar@calendar",
+        "Timeline@timeline",
+        "BudgetBars@budget",
+        "Table@stays",
+        "Checklist@checklist"
+      ],
+      "reply": "4 thing(s) still to book — checklist rendered from trip state."
+    },
+    {
+      "turn": 5,
+      "prompt": "Add a day",
+      "blocks": [
+        "Note@note",
+        "Calendar@calendar",
+        "Timeline@timeline",
+        "BudgetBars@budget",
+        "Table@stays",
+        "Checklist@checklist"
+      ],
+      "reply": "Added a day. Timeline and calendar updated in place — now 5 days."
+    }
+  ],
+  "distinctComponents": [
+    "Note",
+    "Calendar",
+    "Timeline",
+    "BudgetBars",
+    "Table",
+    "Checklist"
+  ]
+}
