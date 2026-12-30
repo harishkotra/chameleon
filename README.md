@@ -4,6 +4,9 @@
 
 A trip-planning app where the page assembles itself: a `Calendar` appears when dates land, a `Timeline` when there are days, `BudgetBars` when there's money, a `Table` of stays, a `Checklist` of what's still unbooked. Drag the budget cap down and the agent reads the new number from shared state on its next turn — state, not a transcript.
 
+<img width="1354" height="1028" alt="Screenshot at Dec 30 11-37-49" src="https://github.com/user-attachments/assets/c110a9c0-99fb-49a7-816a-f8657118d59d" />
+
+
 ## Path shipped: AG-UI fallback (CopilotKit 2.0 read first)
 
 Per the brief, I read https://docs.copilotkit.ai/v2/whats-new-2.0 before coding. 2.0 moved to a `BuiltInAgent` on TanStack AI served as a chat runtime (`2.0.0-rc.60`, `@copilotkit/react-core@next`, no `@copilotkit/react-ui`). That surface assumes a chat transcript — the opposite of this app's "no chat window" constraint — and fighting an RC would have eaten the day. So I shipped the brief's sanctioned fallback, keeping the exact same registry, shared state, and wire format:
